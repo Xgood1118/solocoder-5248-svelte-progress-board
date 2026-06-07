@@ -1,0 +1,1 @@
+import{c as i,a as l}from"../chunks/CCRefphP.js";import{o as s,y as d,a3 as c,f as m}from"../chunks/D8hnOJgT.js";function _(f,a,e,n,u){var r;s&&d();var t=(r=a.$$slots)==null?void 0:r[e],o=!1;t===!0&&(t=a.children,o=!0),t===void 0||t(f,o?()=>n:n)}c();function h(f,a){var e=i(),n=m(e);_(n,a,"default",{}),l(f,e)}export{h as component};
